@@ -15,6 +15,14 @@ const groupBy = (array, key) => {
 
 console.log(groupBy(arrayTest, 'type'));
 ```
+_alternative_
+```
+let result = arrayTest.reduce(function (r, a) {
+  (r[a.type] = r[a.type] || []).push(a)
+  return r
+}, {});
+```
+
 _{
     "1": [
         {
